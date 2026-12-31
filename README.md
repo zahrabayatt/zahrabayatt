@@ -4,9 +4,9 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Software Developer** building software professionally since 2021 across front-end, full-stack and mobile development, using **React**, **TypeScript**, **C#**, **ASP.NET Core** and **Blazor**.
+I'm a **Software Engineer** building software professionally since 2021 across front-end, full-stack and mobile development, using **React**, **TypeScript**, **C#**, **ASP.NET Core** and **Blazor**.
 
-- 🔍 Looking for **full-time software developer roles**, open to **remote opportunities**
+- 🔍 Looking for **full-time software engineer roles**, open to **remote opportunities**
 - 💬 Grew from intern to mentor in the CS Internship program (2021–2023), guiding interns, running weekly C# Q&A sessions and interviewing candidates
 - 🤖 Currently exploring **machine learning** and building ML models from scratch with Python
 - 🎓 BSc in Computer Engineering, Alzahra University
